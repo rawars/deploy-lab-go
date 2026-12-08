@@ -31,3 +31,9 @@ func TestHandler(t *testing.T) {
 		})
 	}
 }
+
+// TestPipelineFailureDemo intentionally fails to verify deployment gating.
+func TestPipelineFailureDemo(t *testing.T) {
+	t.Log("DEMO: verificando que un test fallido detiene la publicación")
+	t.Fatal("FALLO INTENCIONAL: el pipeline debe omitir construcción y despliegue")
+}
