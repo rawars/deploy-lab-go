@@ -6,7 +6,7 @@ tests:
     directory: .
     timeout_seconds: 300
     run: |
-      go test -v ./...
+      go test -v -count=1 ./...
 
 build:
   context: .
