@@ -22,3 +22,14 @@ This sandbox uses Vercel's Go function runtime, not a Docker container.
 This repository is also monitored by a self-hosted Actions installation. A new
 commit on `main` lets us verify outbound periodic change detection independently
 of the existing Vercel integration.
+
+## Docker
+
+The same Go handler can run as a standalone HTTP server in Docker. The image
+build runs the Go tests before compiling a static binary. The runtime uses a
+non-root user and listens on `PORT` (3000 by default).
+
+```sh
+docker build -t deploy-lab-go .
+docker run --rm -p 127.0.0.1:3000:3000 deploy-lab-go
+```
