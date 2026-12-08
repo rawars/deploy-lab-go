@@ -16,3 +16,9 @@ go vet ./...
 ```
 
 This sandbox uses Vercel's Go function runtime, not a Docker container.
+
+## Periodic polling verification
+
+This repository is also monitored by a self-hosted Actions installation. A new
+commit on `main` lets us verify outbound periodic change detection independently
+of the existing Vercel integration.
