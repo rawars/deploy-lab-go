@@ -33,3 +33,7 @@ non-root user and listens on `PORT` (3000 by default).
 docker build -t deploy-lab-go .
 docker run --rm -p 127.0.0.1:3000:3000 deploy-lab-go
 ```
+
+## Prueba de instalación limpia de Actions 0.1.4
+
+La rama `codex/clean-install-014` comprueba la consulta periódica y el pipeline de tests, construcción y despliegue en una instalación nueva. La prueba mantiene `main` sin cambios.
