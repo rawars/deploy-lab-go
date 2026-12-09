@@ -25,8 +25,8 @@ func TestHandler(t *testing.T) {
 			if tc.method == http.MethodGet && body["status"] != "ok" {
 				t.Fatalf("unexpected body: %v", body)
 			}
-			if tc.method == http.MethodGet && body["version"] != "4" {
-				t.Fatalf("version = %q, want 4", body["version"])
+			if tc.method == http.MethodGet && body["version"] != "5" {
+				t.Fatalf("version = %q, want 5", body["version"])
 			}
 			if tc.method == "POST" && w.Header().Get("Allow") != "GET" {
 				t.Fatal("missing Allow header")

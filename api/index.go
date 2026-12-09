@@ -15,6 +15,6 @@ func Handler(w http.ResponseWriter, r *http.Request) {
 		json.NewEncoder(w).Encode(map[string]string{"error": "method not allowed"})
 		return
 	}
-	log.Printf("request method=%s path=%s version=4", r.Method, r.URL.Path)
-	json.NewEncoder(w).Encode(map[string]string{"service": "deploy-lab-go", "status": "ok", "version": "4"})
+	log.Printf("request method=%s path=%s version=5", r.Method, r.URL.Path)
+	json.NewEncoder(w).Encode(map[string]string{"service": "deploy-lab-go", "status": "ok", "version": "5"})
 }
